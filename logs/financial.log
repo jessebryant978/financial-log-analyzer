@@ -1,0 +1,50 @@
+2026-01-19 11:26:19 WARNING FRAUD_DETECTED user_id=1183 amount=1289.85 currency=EUR risk_score=0.85
+2026-01-19 11:26:20 INFO BALANCE_UPDATE user_id=2488
+2026-01-19 11:26:25 INFO TRANSACTION_SUCCESS user_id=3104 amount=822.03 currency=GBP method=bank_transfer
+2026-01-19 11:26:28 INFO BALANCE_UPDATE user_id=1499
+2026-01-19 11:26:31 INFO BALANCE_UPDATE user_id=2817
+2026-01-19 11:26:35 INFO BALANCE_UPDATE user_id=1517
+2026-01-19 11:26:37 INFO REFUND_ISSUED user_id=3974 amount=491.78 currency=EUR original_tx=tx_76879
+2026-01-19 11:26:40 ERROR API_TIMEOUT service=payment_gateway duration_ms=6070
+2026-01-19 11:26:44 INFO BALANCE_UPDATE user_id=3792
+2026-01-19 11:26:47 INFO BALANCE_UPDATE user_id=4586
+2026-01-19 11:26:49 INFO REFUND_ISSUED user_id=3394 amount=1126.39 currency=EUR original_tx=tx_16351
+2026-01-19 11:26:53 INFO TRANSACTION_SUCCESS user_id=2458 amount=42.34 currency=USD method=card
+2026-01-19 11:26:57 INFO TRANSACTION_SUCCESS user_id=1424 amount=1136.06 currency=EUR method=bank_transfer
+2026-01-19 11:27:01 ERROR TRANSACTION_FAILED user_id=1213 amount=1380.26 currency=GBP reason=insufficient_funds
+2026-01-19 11:27:06 ERROR API_TIMEOUT service=payment_gateway duration_ms=2724
+2026-01-19 11:27:09 ERROR TRANSACTION_FAILED user_id=2070 amount=668.69 currency=USD reason=insufficient_funds
+2026-01-19 11:27:12 INFO REFUND_ISSUED user_id=3441 amount=1487.94 currency=EUR original_tx=tx_83754
+2026-01-19 11:27:17 INFO BALANCE_UPDATE user_id=2086
+2026-01-19 11:27:21 ERROR TRANSACTION_FAILED user_id=3090 amount=719.22 currency=USD reason=insufficient_funds
+2026-01-19 11:27:26 INFO TRANSACTION_SUCCESS user_id=3931 amount=159.1 currency=USD method=bank_transfer
+2026-01-19 11:27:30 INFO BALANCE_UPDATE user_id=3786
+2026-01-19 11:27:33 ERROR API_TIMEOUT service=payment_gateway duration_ms=6830
+2026-01-19 11:27:35 INFO TRANSACTION_SUCCESS user_id=3996 amount=1051.54 currency=EUR method=card
+2026-01-19 11:27:38 WARNING FRAUD_DETECTED user_id=1363 amount=668.98 currency=USD risk_score=0.88
+2026-01-19 11:27:40 INFO BALANCE_UPDATE user_id=1121
+2026-01-19 11:27:42 INFO REFUND_ISSUED user_id=1877 amount=1024.56 currency=GBP original_tx=tx_16813
+2026-01-19 11:27:44 INFO BALANCE_UPDATE user_id=2595
+2026-01-19 11:27:47 INFO TRANSACTION_SUCCESS user_id=3216 amount=1047.57 currency=EUR method=bank_transfer
+2026-01-19 11:27:51 INFO TRANSACTION_SUCCESS user_id=2907 amount=792.5 currency=USD method=card
+2026-01-19 11:27:53 INFO TRANSACTION_SUCCESS user_id=2933 amount=457.8 currency=USD method=card
+2026-01-19 11:27:54 INFO REFUND_ISSUED user_id=3690 amount=1284.53 currency=GBP original_tx=tx_65307
+2026-01-19 11:27:56 INFO REFUND_ISSUED user_id=4896 amount=454.93 currency=EUR original_tx=tx_87249
+2026-01-19 11:28:01 WARNING FRAUD_DETECTED user_id=1052 amount=983.77 currency=USD risk_score=0.99
+2026-01-19 11:28:05 ERROR API_TIMEOUT service=payment_gateway duration_ms=4453
+2026-01-19 11:28:06 WARNING FRAUD_DETECTED user_id=4177 amount=589.12 currency=USD risk_score=0.81
+2026-01-19 11:28:11 ERROR API_TIMEOUT service=payment_gateway duration_ms=5878
+2026-01-19 11:28:12 WARNING FRAUD_DETECTED user_id=3145 amount=213.38 currency=GBP risk_score=0.74
+2026-01-19 11:28:15 ERROR TRANSACTION_FAILED user_id=1527 amount=525.09 currency=EUR reason=insufficient_funds
+2026-01-19 11:28:17 ERROR API_TIMEOUT service=payment_gateway duration_ms=4609
+2026-01-19 11:28:19 INFO BALANCE_UPDATE user_id=3052
+2026-01-19 11:28:23 INFO REFUND_ISSUED user_id=3198 amount=1467.6 currency=EUR original_tx=tx_83218
+2026-01-19 11:28:28 INFO BALANCE_UPDATE user_id=3552
+2026-01-19 11:28:32 WARNING FRAUD_DETECTED user_id=2651 amount=785.32 currency=EUR risk_score=0.98
+2026-01-19 11:28:33 INFO REFUND_ISSUED user_id=3168 amount=1325.78 currency=EUR original_tx=tx_98795
+2026-01-19 11:28:36 INFO REFUND_ISSUED user_id=4228 amount=997.53 currency=EUR original_tx=tx_78919
+2026-01-19 11:28:38 ERROR API_TIMEOUT service=payment_gateway duration_ms=1085
+2026-01-19 11:28:40 INFO REFUND_ISSUED user_id=1847 amount=178.06 currency=USD original_tx=tx_85821
+2026-01-19 11:28:44 INFO REFUND_ISSUED user_id=1852 amount=96.47 currency=EUR original_tx=tx_59198
+2026-01-19 11:28:49 ERROR TRANSACTION_FAILED user_id=1122 amount=709.14 currency=USD reason=insufficient_funds
+2026-01-19 11:28:54 INFO BALANCE_UPDATE user_id=3677

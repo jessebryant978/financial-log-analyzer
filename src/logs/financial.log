@@ -1,0 +1,100 @@
+2026-01-19 15:06:58 ERROR API_TIMEOUT service=payment_gateway duration_ms=4489
+2026-01-19 15:07:02 ERROR API_TIMEOUT service=payment_gateway duration_ms=3608
+2026-01-19 15:07:07 INFO BALANCE_UPDATE user_id=2416
+2026-01-19 15:07:12 INFO BALANCE_UPDATE user_id=2282
+2026-01-19 15:07:17 INFO TRANSACTION_SUCCESS user_id=3495 amount=1334.19 currency=EUR method=bank_transfer
+2026-01-19 15:07:19 ERROR API_TIMEOUT service=payment_gateway duration_ms=3511
+2026-01-19 15:07:23 ERROR TRANSACTION_FAILED user_id=2328 amount=663.28 currency=GBP reason=insufficient_funds
+2026-01-19 15:07:24 INFO TRANSACTION_SUCCESS user_id=4793 amount=1494.2 currency=GBP method=bank_transfer
+2026-01-19 15:07:26 ERROR TRANSACTION_FAILED user_id=1124 amount=1070.79 currency=EUR reason=insufficient_funds
+2026-01-19 15:07:29 ERROR TRANSACTION_FAILED user_id=2619 amount=545.25 currency=EUR reason=insufficient_funds
+2026-01-19 15:07:31 INFO BALANCE_UPDATE user_id=2519
+2026-01-19 15:07:34 INFO TRANSACTION_SUCCESS user_id=2608 amount=727.88 currency=GBP method=paypal
+2026-01-19 15:07:39 WARNING FRAUD_DETECTED user_id=4329 amount=567.46 currency=GBP risk_score=0.86
+2026-01-19 15:07:44 ERROR TRANSACTION_FAILED user_id=4113 amount=1041.09 currency=GBP reason=insufficient_funds
+2026-01-19 15:07:45 INFO REFUND_ISSUED user_id=4391 amount=828.72 currency=GBP original_tx=tx_98811
+2026-01-19 15:07:50 INFO TRANSACTION_SUCCESS user_id=3224 amount=260.68 currency=USD method=bank_transfer
+2026-01-19 15:07:51 ERROR API_TIMEOUT service=payment_gateway duration_ms=1134
+2026-01-19 15:07:54 ERROR TRANSACTION_FAILED user_id=4483 amount=759.06 currency=USD reason=insufficient_funds
+2026-01-19 15:07:57 INFO BALANCE_UPDATE user_id=3618
+2026-01-19 15:08:02 ERROR TRANSACTION_FAILED user_id=4292 amount=993.58 currency=EUR reason=insufficient_funds
+2026-01-19 15:08:06 WARNING FRAUD_DETECTED user_id=3405 amount=875.01 currency=GBP risk_score=0.9
+2026-01-19 15:08:07 INFO REFUND_ISSUED user_id=1654 amount=597.94 currency=GBP original_tx=tx_89370
+2026-01-19 15:08:10 ERROR API_TIMEOUT service=payment_gateway duration_ms=3543
+2026-01-19 15:08:15 INFO TRANSACTION_SUCCESS user_id=3506 amount=1221.21 currency=EUR method=card
+2026-01-19 15:08:19 ERROR TRANSACTION_FAILED user_id=3331 amount=1119.41 currency=EUR reason=insufficient_funds
+2026-01-19 15:08:22 ERROR API_TIMEOUT service=payment_gateway duration_ms=3311
+2026-01-19 15:08:24 INFO BALANCE_UPDATE user_id=2502
+2026-01-19 15:08:26 ERROR TRANSACTION_FAILED user_id=1911 amount=86.49 currency=EUR reason=insufficient_funds
+2026-01-19 15:08:28 WARNING FRAUD_DETECTED user_id=1271 amount=423.87 currency=EUR risk_score=0.92
+2026-01-19 15:08:31 ERROR TRANSACTION_FAILED user_id=4755 amount=524.1 currency=GBP reason=insufficient_funds
+2026-01-19 15:08:32 INFO BALANCE_UPDATE user_id=1172
+2026-01-19 15:08:34 WARNING FRAUD_DETECTED user_id=2536 amount=519.05 currency=EUR risk_score=0.87
+2026-01-19 15:08:35 INFO BALANCE_UPDATE user_id=4355
+2026-01-19 15:08:37 INFO TRANSACTION_SUCCESS user_id=2965 amount=589.59 currency=GBP method=card
+2026-01-19 15:08:38 ERROR API_TIMEOUT service=payment_gateway duration_ms=4030
+2026-01-19 15:08:39 WARNING FRAUD_DETECTED user_id=4281 amount=670.13 currency=GBP risk_score=0.82
+2026-01-19 15:08:40 INFO BALANCE_UPDATE user_id=2662
+2026-01-19 15:08:42 INFO BALANCE_UPDATE user_id=4181
+2026-01-19 15:08:43 WARNING FRAUD_DETECTED user_id=3081 amount=1438.34 currency=USD risk_score=0.77
+2026-01-19 15:08:44 INFO REFUND_ISSUED user_id=4251 amount=578.66 currency=GBP original_tx=tx_37743
+2026-01-19 15:08:47 WARNING FRAUD_DETECTED user_id=3138 amount=1294.12 currency=EUR risk_score=0.81
+2026-01-19 15:08:48 ERROR TRANSACTION_FAILED user_id=3445 amount=329.05 currency=EUR reason=insufficient_funds
+2026-01-19 15:08:49 INFO BALANCE_UPDATE user_id=3576
+2026-01-19 15:08:52 INFO REFUND_ISSUED user_id=3678 amount=699.81 currency=USD original_tx=tx_10651
+2026-01-19 15:08:53 INFO BALANCE_UPDATE user_id=4864
+2026-01-19 15:08:56 INFO TRANSACTION_SUCCESS user_id=4938 amount=911.1 currency=GBP method=bank_transfer
+2026-01-19 15:08:57 ERROR TRANSACTION_FAILED user_id=2316 amount=1063.56 currency=USD reason=insufficient_funds
+2026-01-19 15:09:01 ERROR TRANSACTION_FAILED user_id=4659 amount=1062.13 currency=GBP reason=insufficient_funds
+2026-01-19 15:09:06 INFO REFUND_ISSUED user_id=3755 amount=290.15 currency=EUR original_tx=tx_35734
+2026-01-19 15:09:11 WARNING FRAUD_DETECTED user_id=1875 amount=80.31 currency=GBP risk_score=0.85
+2026-01-19 15:09:13 INFO REFUND_ISSUED user_id=2033 amount=1250.79 currency=EUR original_tx=tx_43245
+2026-01-19 15:09:17 INFO REFUND_ISSUED user_id=1573 amount=597.66 currency=EUR original_tx=tx_61223
+2026-01-19 15:09:20 ERROR TRANSACTION_FAILED user_id=4868 amount=325.79 currency=EUR reason=insufficient_funds
+2026-01-19 15:09:23 INFO TRANSACTION_SUCCESS user_id=3483 amount=971.73 currency=USD method=paypal
+2026-01-19 15:09:24 ERROR TRANSACTION_FAILED user_id=1764 amount=337.47 currency=EUR reason=insufficient_funds
+2026-01-19 15:09:25 INFO BALANCE_UPDATE user_id=4216
+2026-01-19 15:09:30 WARNING FRAUD_DETECTED user_id=4133 amount=243.4 currency=GBP risk_score=0.84
+2026-01-19 15:09:33 WARNING FRAUD_DETECTED user_id=4169 amount=1228.25 currency=GBP risk_score=0.77
+2026-01-19 15:09:36 ERROR TRANSACTION_FAILED user_id=4915 amount=1180.38 currency=GBP reason=insufficient_funds
+2026-01-19 15:09:37 INFO REFUND_ISSUED user_id=1589 amount=1195.19 currency=USD original_tx=tx_10278
+2026-01-19 15:09:39 ERROR API_TIMEOUT service=payment_gateway duration_ms=4842
+2026-01-19 15:09:43 INFO REFUND_ISSUED user_id=3229 amount=47.14 currency=GBP original_tx=tx_83401
+2026-01-19 15:09:45 ERROR API_TIMEOUT service=payment_gateway duration_ms=3943
+2026-01-19 15:09:47 WARNING FRAUD_DETECTED user_id=3635 amount=481.76 currency=USD risk_score=0.95
+2026-01-19 15:09:50 INFO TRANSACTION_SUCCESS user_id=2248 amount=519.87 currency=EUR method=bank_transfer
+2026-01-19 15:09:54 INFO BALANCE_UPDATE user_id=2379
+2026-01-19 15:09:55 INFO BALANCE_UPDATE user_id=3256
+2026-01-19 15:09:58 ERROR API_TIMEOUT service=payment_gateway duration_ms=5456
+2026-01-19 15:10:00 ERROR API_TIMEOUT service=payment_gateway duration_ms=1376
+2026-01-19 15:10:01 INFO BALANCE_UPDATE user_id=2660
+2026-01-19 15:10:05 ERROR API_TIMEOUT service=payment_gateway duration_ms=2399
+2026-01-19 15:10:07 INFO REFUND_ISSUED user_id=4402 amount=535.45 currency=USD original_tx=tx_82802
+2026-01-19 15:10:09 WARNING FRAUD_DETECTED user_id=2772 amount=381.6 currency=USD risk_score=0.92
+2026-01-19 15:10:11 WARNING FRAUD_DETECTED user_id=1087 amount=767.88 currency=USD risk_score=0.92
+2026-01-19 15:10:14 ERROR API_TIMEOUT service=payment_gateway duration_ms=6720
+2026-01-19 15:10:19 INFO REFUND_ISSUED user_id=2603 amount=922.01 currency=GBP original_tx=tx_37475
+2026-01-19 15:10:20 ERROR API_TIMEOUT service=payment_gateway duration_ms=3025
+2026-01-19 15:10:25 INFO REFUND_ISSUED user_id=1379 amount=921.03 currency=USD original_tx=tx_55810
+2026-01-19 15:10:26 WARNING FRAUD_DETECTED user_id=2630 amount=205.02 currency=GBP risk_score=0.87
+2026-01-19 15:10:28 INFO TRANSACTION_SUCCESS user_id=4465 amount=1439.8 currency=EUR method=card
+2026-01-19 15:10:30 INFO REFUND_ISSUED user_id=1567 amount=1034.78 currency=GBP original_tx=tx_30063
+2026-01-19 15:10:35 ERROR TRANSACTION_FAILED user_id=1784 amount=529.46 currency=EUR reason=insufficient_funds
+2026-01-19 15:10:37 INFO TRANSACTION_SUCCESS user_id=4005 amount=1432.1 currency=EUR method=bank_transfer
+2026-01-19 15:10:41 ERROR API_TIMEOUT service=payment_gateway duration_ms=1406
+2026-01-19 15:10:44 INFO TRANSACTION_SUCCESS user_id=3555 amount=1102.68 currency=GBP method=card
+2026-01-19 15:10:46 INFO BALANCE_UPDATE user_id=2038
+2026-01-19 15:10:50 WARNING FRAUD_DETECTED user_id=4573 amount=8.31 currency=GBP risk_score=0.76
+2026-01-19 15:10:55 WARNING FRAUD_DETECTED user_id=2523 amount=163.62 currency=USD risk_score=0.75
+2026-01-19 15:10:58 INFO REFUND_ISSUED user_id=4303 amount=500.49 currency=USD original_tx=tx_43379
+2026-01-19 15:11:03 ERROR API_TIMEOUT service=payment_gateway duration_ms=4868
+2026-01-19 15:11:05 ERROR API_TIMEOUT service=payment_gateway duration_ms=5906
+2026-01-19 15:11:08 INFO REFUND_ISSUED user_id=4758 amount=1409.35 currency=USD original_tx=tx_20806
+2026-01-19 15:11:10 INFO REFUND_ISSUED user_id=3055 amount=468.94 currency=GBP original_tx=tx_98764
+2026-01-19 15:11:13 ERROR TRANSACTION_FAILED user_id=3926 amount=1060.25 currency=USD reason=insufficient_funds
+2026-01-19 15:11:18 ERROR API_TIMEOUT service=payment_gateway duration_ms=1677
+2026-01-19 15:11:23 WARNING FRAUD_DETECTED user_id=1005 amount=825.61 currency=GBP risk_score=0.91
+2026-01-19 15:11:28 INFO BALANCE_UPDATE user_id=1721
+2026-01-19 15:11:33 INFO REFUND_ISSUED user_id=3844 amount=188.81 currency=GBP original_tx=tx_24611
+2026-01-19 15:11:37 ERROR API_TIMEOUT service=payment_gateway duration_ms=2584
+2026-01-19 15:11:41 INFO BALANCE_UPDATE user_id=2302

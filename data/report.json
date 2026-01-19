@@ -1,0 +1,110 @@
+{
+  "total_logs": 50,
+  "levels": {
+    "WARNING": 11,
+    "INFO": 25,
+    "ERROR": 14
+  },
+  "events": {
+    "FRAUD_DETECTED": 11,
+    "TRANSACTION_SUCCESS": 10,
+    "BALANCE_UPDATE": 9,
+    "TRANSACTION_FAILED": 6,
+    "API_TIMEOUT": 8,
+    "REFUND_ISSUED": 6
+  },
+  "financial": {
+    "total_revenue": 6310.31,
+    "revenue_per_currency": {
+      "GBP": 2825.8599999999997,
+      "EUR": 1525.0700000000002,
+      "USD": 1959.38
+    },
+    "average_transaction": 631.03,
+    "max_transaction": 1465.27,
+    "transaction_count": 10
+  },
+  "users": {
+    "top_users_by_revenue": [
+      [
+        1681,
+        1465.27
+      ],
+      [
+        3865,
+        1246.73
+      ],
+      [
+        4635,
+        946.97
+      ],
+      [
+        3411,
+        933.79
+      ],
+      [
+        4212,
+        470.48
+      ]
+    ],
+    "users_with_most_errors": [
+      [
+        3992,
+        1
+      ],
+      [
+        3036,
+        1
+      ],
+      [
+        2951,
+        1
+      ],
+      [
+        4942,
+        1
+      ],
+      [
+        1179,
+        1
+      ]
+    ],
+    "unique_users": 16
+  },
+  "time": {
+    "logs_per_hour": {
+      "13": 50
+    },
+    "busiest_hour": [
+      13,
+      50
+    ]
+  },
+  "fraud": {
+    "fraud_events": 11,
+    "average_risk_score": 0.88,
+    "highest_risk_score": 0.98,
+    "most_flagged_users": [
+      [
+        3557,
+        1
+      ],
+      [
+        1690,
+        1
+      ],
+      [
+        4029,
+        1
+      ],
+      [
+        2385,
+        1
+      ],
+      [
+        1076,
+        1
+      ]
+    ]
+  }
+}
